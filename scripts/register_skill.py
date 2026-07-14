@@ -6,6 +6,8 @@ from datetime import date
 from pathlib import Path
 
 
+import utils.transport
+import utils.session
 def parse_args():
     parser = argparse.ArgumentParser(
         description="Upsert a skill record into registry/skills.json."
